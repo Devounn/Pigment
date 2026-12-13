@@ -1,0 +1,8 @@
+
+Experiment	Architecture	Train Time	PSNR (dB)	SSIM	LPIPS	FID
+baseline_cnn_ae	Baseline CNN AE (30 ep)	10.4 min	23.57	0.9258	0.1839	51.36
+e2_unet_resnet18	U-Net ResNet-18 (30 ep)	30.6 min	24.13	0.9410	0.1646	41.29
+ft_unet_resnet18	U-Net ResNet-18 Fine-Tuned (+15 ep, L1 + LPIPS)	+29.0 min	24.30	0.9413	0.1526	39.97
+m2_pix2pix	Pix2Pix PatchGAN (30 ep)	40.3 min	22.61	0.9132	0.1817	32.97
+ft_pix2pix	Pix2Pix Fine-Tuned (+15 ep, L1 + LPIPS + EMA)	+39.9 min	23.21	0.9182	0.1672	31.55
+m3_palette	Palette Diffusion (30 ep, 50-step DDIM)	502.3 min	12.07	0.4869	0.5300	69.57

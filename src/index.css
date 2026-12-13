@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0d0d0f;
+    color: #f2efe9;
+    overflow-x: hidden;
+  }
+}
+
+/* Base darkroom charcoal canvas */
+.darkroom-bg {
+  background-color: #0d0d0f;
+  background-image: linear-gradient(180deg, #101013 0%, #0b0b0d 100%);
+}
+
+/* Cursor-reactive pigment wash layered behind page content */
+.cursor-pigment {
+  --px: 62vw;
+  --py: 28vh;
+  --tx: 55vw;
+  --ty: 34vh;
+  --hue-a: 32;
+  --hue-b: 205;
+  --pigment-opacity: 0.65;
+  opacity: var(--pigment-opacity);
+  background-image:
+    radial-gradient(
+      620px circle at var(--px) var(--py),
+      hsla(var(--hue-a), 42%, 52%, 0.075),
+      hsla(var(--hue-a), 38%, 44%, 0.025) 48%,
+      transparent 76%
+    ),
+    radial-gradient(
+      780px circle at var(--tx) var(--ty),
+      hsla(var(--hue-b), 38%, 48%, 0.045),
+      transparent 74%
+    );
+  will-change: background-image, opacity;
+}
+
+/* Elevated photo frame and studio container */
+.surface-panel {
+  background: linear-gradient(180deg, #17171b 0%, #121215 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 24px 60px -24px rgba(0, 0, 0, 0.85);
+}
+
+/* Recessed matte drop well */
+.surface-well {
+  background: #0a0a0c;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+/* Primary tactile ivory button */
+.btn-primary {
+  background: linear-gradient(180deg, #f7f4ee 0%, #e5e0d6 100%);
+  color: #111113;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 4px 14px -4px rgba(0, 0, 0, 0.6);
+  transition: filter 140ms ease, transform 100ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(1.04);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+/* Secondary tactile dark button */
+.btn-secondary {
+  background: linear-gradient(180deg, #212126 0%, #18181c 100%);
+  color: #ece8e1;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background 140ms ease, border-color 140ms ease, transform 100ms ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: linear-gradient(180deg, #28282f 0%, #1f1f24 100%);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: translateY(1px);
+}
