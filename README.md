@@ -1,10 +1,12 @@
 # Pigment
 
-Browser-based black and white photo colorization powered by ONNX Runtime Web. Everything runs locally on your device with no backend server or image uploads.
+Black and white photo colorization. Everything runs locally on your device with no backend server or image uploads.
 
 **Live App:** [pigment-chi.vercel.app](https://pigment-chi.vercel.app/)
 **Model Weights & ONNX Hub:** [huggingface.co/alexcsl10/image-recolorization-dl](https://huggingface.co/alexcsl10/image-recolorization-dl)
 **Original HF Space:** [huggingface.co/spaces/alexcsl10/image-recolorization-dl](https://huggingface.co/spaces/alexcsl10/image-recolorization-dl)
+
+<img width="1440" height="900" alt="hero" src="https://github.com/user-attachments/assets/969fcfa1-7c8b-494d-b636-af8fceb6b2bb" />
 
 ## Features
 
