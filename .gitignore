@@ -21,3 +21,6 @@ pnpm-debug.log*
 # Vercel
 .vercel/
 
+# Local screenshots
+screenshots/
+
